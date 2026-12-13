@@ -1009,7 +1009,7 @@
     // If Formspree ID not set, handle locally
     if (false) {
       e.preventDefault();
-      msg.textContent = "You’re in. Welcome to Stunnamania.";
+      msg.textContent = "You’re in!";
       form.reset();
       setTimeout(function() { msg.textContent = ""; }, 5000);
       return;
@@ -1022,7 +1022,7 @@
       headers: { "Accept": "application/json" }
     }).then(function(r) {
       if (r.ok) {
-        msg.textContent = "You’re in. Welcome to Stunnamania.";
+        msg.textContent = "You’re in!";
         form.reset();
         setTimeout(function() { msg.textContent = ""; }, 5000);
       } else {
